@@ -1,0 +1,102 @@
+ Node.js PATH Issue - Quick Fix
+The Node.js installation hasn't been added to your system PATH yet. Here's what to do:
+
+Option 1: Restart Your Computer (Recommended) ⚡
+The easiest solution:
+
+Save all your work
+Restart your computer
+After restart, Node.js will be in the PATH
+Option 2: Use VS Code Terminal (Works Immediately) ✅
+VS Code often recognizes Node.js even when PowerShell doesn't:
+
+Follow these exact steps:
+
+Open VS Code
+Open the frontend folder:
+File → Open Folder
+Navigate to: c:/Users/ziro_device/Desktop/student courese enrtroolment system/frontend
+Click Select Folder
+Open a NEW terminal in VS Code:
+Press Ctrl + Shift + ` (creates new terminal)
+Or: Terminal → New Terminal
+Verify Node.js is recognized:
+bash
+node --version
+npm --version
+If you see version numbers, proceed to step 5!
+Install dependencies:
+bash
+npm install
+Wait 2-3 minutes...
+Start the development server:
+bash
+npm run dev
+You should see:
+VITE v5.1.4  ready in XXX ms
+➜  Local:   http://localhost:5173/
+Ctrl + Click on the http://localhost:5173/ link to open in browser
+🎯 COMPLETE STARTUP ORDER (For You)
+Since you have Node.js installed, here's your exact order:
+
+1️⃣ Start Backend (IntelliJ IDEA)
+In IntelliJ IDEA:
+
+You already have StudentEnrollmentApplication.java open
+Click the green play button (▶️) next to the class name (around line 7)
+Select "Run 'StudentEnrollmentApplication'"
+Wait for: Started StudentEnrollmentApplication in X.XXX seconds
+Keep IntelliJ running!
+2️⃣ Start Frontend (VS Code)
+In VS Code:
+
+Open folder: frontend
+Open terminal: Ctrl + Shift + `
+Run: npm install (first time only)
+Run: npm run dev
+Keep VS Code running!
+3️⃣ Open Browser
+Go to: http://localhost:5173
+📋 Quick Checklist
+Before you start:
+
+ MySQL is running
+ IntelliJ IDEA is open with backend project
+ VS Code is ready
+Then execute in order:
+
+ IntelliJ: Click green ▶️ button → Backend starts on port 8080
+ VS Code: Open frontend folder → Open terminal
+ VS Code Terminal: npm install (if first time)
+ VS Code Terminal: npm run dev → Frontend starts on port 5173
+ Browser: Open http://localhost:5173
+🚨 If VS Code Still Doesn't Recognize npm:
+Try these in order:
+
+A. Close and reopen VS Code
+
+Close VS Code completely
+Reopen it
+Try npm --version in terminal
+B. Use Command Prompt instead of PowerShell
+
+In VS Code terminal, click the dropdown (next to the + icon)
+Select "Command Prompt" instead of PowerShell
+Try npm --version
+C. Find Node.js installation path
+
+Open File Explorer
+Go to: C:\Program Files\nodejs\
+If you see node.exe and npm.cmd, Node.js is installed
+You just need to restart your computer to update PATH
+✅ Recommended Action:
+Try this RIGHT NOW in VS Code:
+
+Open VS Code
+Open frontend folder
+Open Terminal (Ctrl + `)
+Type: node --version
+Does it show a version number?
+
+✅ YES → Proceed with npm install then npm run dev
+❌ NO → Restart your computer, then try again

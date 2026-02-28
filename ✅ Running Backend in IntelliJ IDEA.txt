@@ -1,0 +1,149 @@
+✅ Running Backend in IntelliJ IDEA
+Step 1: Open Backend in IntelliJ IDEA
+Open IntelliJ IDEA
+Click File → Open
+Navigate to: c:/Users/ziro_device/Desktop/student courese enrtroolment system/backend
+Click OK
+Wait for IntelliJ to index the project and download Maven dependencies
+Step 2: Configure Database
+Make sure MySQL is running
+Open src/main/resources/application.properties
+Verify your MySQL credentials:
+properties
+spring.datasource.username=root
+spring.datasource.password=root
+Step 3: Run the Backend
+Option A: Using the Run Button (Easiest)
+
+Open StudentEnrollmentApplication.java (you already have it open!)
+Look for the green play button (▶️) next to the main method or class name
+Click it and select "Run 'StudentEnrollmentApplication'"
+Option B: Using Maven
+
+Open the Maven panel (usually on the right side)
+Expand student-enrollment → Plugins → spring-boot
+Double-click spring-boot:run
+Option C: Using Terminal in IntelliJ
+
+Open Terminal in IntelliJ (bottom panel)
+Run:
+bash
+mvn spring-boot:run
+Step 4: Verify Backend is Running
+You should see in the console:
+
+Started StudentEnrollmentApplication in X.XXX seconds
+The backend will be running on: http://localhost:8080
+
+✅ Running Frontend in VS Code
+Step 1: Open Frontend in VS Code
+Open VS Code
+Click File → Open Folder
+Navigate to: c:/Users/ziro_device/Desktop/student courese enrtroolment system/frontend
+Click Select Folder
+Step 2: Install Node.js (If Not Already Installed)
+⚠️ IMPORTANT: You need Node.js first!
+
+Download from: https://nodejs.org/
+Install the LTS version
+Restart VS Code after installation
+Verify in VS Code terminal:
+bash
+node --version
+npm --version
+Step 3: Install Dependencies
+Open Terminal in VS Code (Ctrl + ` or View → Terminal)
+Run:
+bash
+npm install
+Wait for all packages to install (this may take 2-3 minutes)
+Step 4: Run the Frontend
+In the VS Code terminal, run:
+
+bash
+npm run dev
+You should see:
+
+VITE v5.1.4  ready in XXX ms
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+Step 5: Open the Application
+Ctrl + Click on http://localhost:5173/ in the terminal
+Or manually open your browser and go to: http://localhost:5173
+🎯 Complete Workflow
+Daily Development Routine:
+Start MySQL (if not already running)
+Open IntelliJ IDEA → Run backend
+Open VS Code → Run npm run dev
+Open Browser → Go to http://localhost:5173
+Two Windows Setup:
+┌─────────────────────────────┐  ┌─────────────────────────────┐
+│     IntelliJ IDEA           │  │        VS Code              │
+│                             │  │                             │
+│  Backend (Spring Boot)      │  │  Frontend (React)           │
+│  Port: 8080                 │  │  Port: 5173                 │
+│                             │  │                             │
+│  Console shows:             │  │  Terminal shows:            │
+│  "Started Application..."   │  │  "VITE ready..."            │
+└─────────────────────────────┘  └─────────────────────────────┘
+                 │                           │
+                 └───────────┬───────────────┘
+                             │
+                    ┌────────▼────────┐
+                    │   Browser       │
+                    │ localhost:5173  │
+                    └─────────────────┘
+🔥 Pro Tips
+1. Keep Both Running
+Keep both IntelliJ and VS Code open
+Backend must be running for frontend to work
+Frontend automatically proxies /api/* requests to backend
+2. Hot Reload
+Frontend: Changes auto-reload (Vite hot module replacement)
+Backend: IntelliJ can auto-reload with Spring DevTools
+3. Debugging
+Backend: Use IntelliJ debugger (set breakpoints in Java code)
+Frontend: Use browser DevTools (F12) or VS Code debugger
+4. Stopping the Servers
+Backend: Click the red stop button (■) in IntelliJ
+Frontend: Press Ctrl + C in VS Code terminal
+🚨 Common Issues & Solutions
+"npm is not recognized" in VS Code
+→ Install Node.js and restart VS Code
+
+Backend won't start in IntelliJ
+→ Check MySQL is running and credentials are correct
+
+Frontend shows "Failed to fetch"
+→ Make sure backend is running on port 8080
+
+Port 8080 already in use
+→ Stop other Java applications or change the port in application.properties
+
+Port 5173 already in use
+→ Vite will automatically use the next available port (5174, 5175, etc.)
+
+✅ Quick Start Commands
+In IntelliJ IDEA Terminal:
+
+bash
+# Navigate to backend (if needed)
+cd backend
+# Run backend
+mvn spring-boot:run
+In VS Code Terminal:
+
+bash
+# First time only - install dependencies
+npm install
+# Every time - start dev server
+npm run dev
+📝 Verification Checklist
+ MySQL is running
+ Backend running in IntelliJ (port 8080)
+ Frontend running in VS Code (port 5173)
+ Browser open at http://localhost:5173
+ Can see the home page
+ Can register and login
+This is the standard professional setup! IntelliJ for Java/Spring Boot and VS Code for React is exactly how most full-stack developers work. 🚀
+

@@ -1,0 +1,20 @@
+# Ignore build output
+target/
+
+# IDE folders
+.idea/
+.vscode/
+
+# Log files
+*.log
+
+# Compiled classes
+*.class
+
+# Maven wrapper logs
+.mvn/wrapper/maven-wrapper.jar
+
+# Eclipse files (if any)
+.project
+.classpath
+.settings/
